@@ -1,0 +1,15 @@
+Slice or invalid input,Count,MAE or behaviour,Example error,Limit
+Rain,6,"M0 39.380, M1 16.331","Day 139, M0 absolute error 47.35",Validation only
+Dry,24,"M0 20.062, M1 4.859","Day 123, M0 absolute error 29.41",Validation only
+Workday,22,"M0 21.725, M1 6.505","Day 136, M0 absolute error 40.41",Validation only
+Weekend,8,"M0 29.978, M1 8.936","Day 139, M0 absolute error 47.35",Validation only
+Below 55,14,"M0 31.523, M1 8.378","Day 139, M0 absolute error 47.35",Validation only
+55 or more,16,"M0 17.279, M1 6.081","Day 134, M0 absolute error 25.41",Validation only
+Yesterday beats M0,24,"M0 25.889, M1 7.014","Day 139, M0 absolute error 47.35",Validation only
+Yesterday beats M1,9,"M0 23.389, M1 10.930","Day 139, M0 absolute error 47.35",Validation only
+0,1,Rejected,ValueError,Single input
+181,1,Rejected,ValueError,Single input
+2.5,1,Rejected,ValueError,Single input
+None,1,Rejected,ValueError,Single input
+'7',1,Rejected,ValueError,Single input
+True,1,Rejected,ValueError,Single input

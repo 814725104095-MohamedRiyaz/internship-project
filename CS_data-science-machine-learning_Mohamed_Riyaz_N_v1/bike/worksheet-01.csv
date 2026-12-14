@@ -1,0 +1,6 @@
+Feature,Definition,Available when predicting,Generation order,Leakage risk
+day,Integer sequence 1 to 180,Yes,1,Calendar known
+weekday,Integer day modulo 7 with codes 0 to 4 as workdays,Yes,2,Derived from day
+temp,Continuous 15 plus seasonal sine times 10 plus uniform jitter from -2 to 2,No - observed during day,3 first random draw,Actual weather leaks future information
+rain,Binary indicator of random draw below 0.25,No - observed during day,4 second draw,Diagnostic only
+demand,Nonnegative rounded rentals using full precision temperature and uniform noise from -8 to 8,No - after close,5 third draw,Target only except previous closed day

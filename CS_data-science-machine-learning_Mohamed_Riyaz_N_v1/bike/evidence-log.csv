@@ -1,0 +1,6 @@
+id,claim,expected result,actual result,evidence,conclusion,what this does NOT establish
+E1,Repeatability,Identical normalized bytes,bad5379dbf4ecdbb9b3f38c42bedd583b7c0e02952e9a45b38b1e64395409326,run.py generation assertion,Two outputs match,All platforms tested
+E2,Calendar effect,Higher workday mean,80.41 vs 73.35,workday.csv,Observed on training,Real demand
+E3,Model comparison,Beat 12.33,M0 23.93 and M1 7.15,validation.csv,Only M1 wins,Every day wins
+E4,Input guard,Reject six cases,Six rejected,worksheet-04.csv,Examples pass,All malformed batches covered
+E5,Frozen evaluation,30 predictions,30 with MAE 9.25,test.csv,Error exceeds validation,Deployment readiness

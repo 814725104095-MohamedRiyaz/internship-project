@@ -1,0 +1,2 @@
+Reconstructed project brief | Synthetic data only
+Before each day opens, how many rentals should fictional CityLoop expect? The operations planner uses this estimate to plan bike availability. Use calendar features only for M1 and yesterday's closed count for the rolling comparison. Compare MAE against both naive methods. Freeze before final evaluation.

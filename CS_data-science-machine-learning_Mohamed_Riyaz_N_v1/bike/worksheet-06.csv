@@ -1,0 +1,5 @@
+Reproduction step,Seed or version,Command,Expected artifact,Tolerance
+Install,Python 3.12.16,python -m pip install -r requirements.txt,Pinned direct packages,Exact versions
+Generate,42,python run.py,bike_demand.csv,Exact normalized SHA256 in evidence log
+Compare,42,python run.py,validation.csv and day 121 prediction 57.706675,0.000001
+Independent audit in clean directory only,42,python run.py --final,test.csv MAE 9.249711,0.000001

@@ -1,0 +1,33 @@
+File,Group
+README.md,Project
+Slides.html,Project
+Workbook.xlsx,Project
+baseline.csv,Project
+bike_demand.csv,Project
+data-dictionary.csv,Project
+evidence-log.csv,Project
+experiment-log.csv,Project
+file-index.csv,Project
+model-card.md,Project
+original/README.txt,Starter materials
+original/data/generate_data.py,Starter materials
+original/data/splits.csv,Starter materials
+original/evidence-log.csv,Starter materials
+original/templates/baseline.csv,Starter materials
+original/templates/data-dictionary.csv,Starter materials
+original/templates/experiment-log.csv,Starter materials
+profile.csv,Project
+rain.csv,Project
+requirements.txt,Project
+run.py,Project
+starter-brief.txt,Project
+test.csv,Project
+training.png,Project
+validation.csv,Project
+workday.csv,Project
+worksheet-01.csv,Project
+worksheet-02.csv,Project
+worksheet-03.csv,Project
+worksheet-04.csv,Project
+worksheet-05.csv,Project
+worksheet-06.csv,Project

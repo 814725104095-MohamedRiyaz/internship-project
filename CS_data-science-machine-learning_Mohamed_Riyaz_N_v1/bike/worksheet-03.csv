@@ -1,0 +1,3 @@
+Run ID,Train fitted steps,Model,Validation MAE,Baseline MAE,Decision
+M0,"OLS with intercept, days 1-120",Workday,23.925900592795266,12.333333333333334,Baseline wins
+M1,"OLS with intercept, days 1-120",Workday + seasonal sine,7.153161404138876,12.333333333333334,Beats both

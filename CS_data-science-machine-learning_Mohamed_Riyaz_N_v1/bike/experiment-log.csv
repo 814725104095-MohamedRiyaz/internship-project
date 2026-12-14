@@ -1,0 +1,2 @@
+Hypothesis,Single change,Validation result,Frozen choice,Final test result
+Calendar season explains M0 overprediction,Add sin(day/28) from supplied generator,7.153161 vs M0 23.925901,M1 without refit,9.249711

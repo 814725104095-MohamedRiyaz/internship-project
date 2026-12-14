@@ -1,0 +1,4 @@
+Window,Days,Purpose,Allowed fitting,Metric
+Train,1-120,Explore and estimate,OLS and mean,Descriptive statistics
+Validation,121-150,Compare and diagnose,None,MAE
+Test,151-180,Final frozen evaluation,None,MAE once
